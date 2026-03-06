@@ -1,0 +1,27 @@
+# Example Asset File
+
+This is an example of an asset file — a template or resource used in the skill's output.
+
+## Purpose
+
+Asset files are NOT loaded into the agent's context. They are:
+- Copied and customized for use
+- Modified based on specific needs
+- Used as boilerplate or starting points
+
+## Examples of Asset Files
+
+- HTML/CSS templates
+- Configuration file templates
+- Boilerplate code
+- Document templates
+
+## Template Variables
+
+Document any placeholders used in your templates:
+
+- `{{TITLE}}` — The document title
+- `{{PROJECT_NAME}}` — Name of the project
+- `{{VALUE}}` — Configuration value
+
+Replace this file with your actual asset.
